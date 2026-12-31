@@ -14,6 +14,13 @@ The app follows the flow from the supplied Figma design and brief:
 
 The visual blob on Home, Walkthrough, and Input Result combines the supplied Lottie animation (as a mask) with the textured image exported from Figma.
 
+## Preview
+<img width="421" height="724" alt="image" src="https://github.com/user-attachments/assets/9866fd21-f76b-4a20-a4a9-65b3584f71bf" />
+
+Link Preview = https://mobile-first-juice.bchdims.workers.dev/
+
+Note = Please install https://chromewebstore.google.com/detail/phone-simulator-free-mobi/ckejmhbmlajgoklhgbapkiccekfoccmk to see the result in mobile view or just open the web using phone
+
 ## Tech stack
 
 | Area | Technology |

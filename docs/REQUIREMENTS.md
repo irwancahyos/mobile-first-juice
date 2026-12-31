@@ -102,7 +102,7 @@ Use Next.js, CSS variables, and reusable components. Accessibility and pixel-per
 | Animations with GSAP and Lottie integration | GSAP transitions, Lenis smooth scroll, Lottie mask on home/tutorial and Lottie summary icon, Web Animations API confirmation icon | Met |
 | Git repository (GitHub) | Repository initialised locally; commit/push pending | Pending |
 | README with local setup | `README.md` covers project overview, stack, run commands, structure, docs | Met |
-| Deployment | Optional in PDF | Not done (optional) |
+| Deployment | Optional in PDF | Configured for Cloudflare Pages static export (`output: "export"`, build output `out`); deploy via Pages dashboard |
 
 ## 3. Recruiter email additions
 
@@ -129,7 +129,7 @@ Use Next.js, CSS variables, and reusable components. Accessibility and pixel-per
 
 ## 5. Verification snapshot
 
-- `npm run typecheck`, `npm run lint` (0 errors, 2 `no-img-element` warnings), and `npm run build` pass.
+- `npm run typecheck`, `npm run lint` (0 errors, 2 `no-img-element` warnings), and `npm run build` pass; `npm run build` produces the static `out/` directory for Cloudflare Pages.
 - Browser checks: validation, focus flow, Swiper keyboard/a11y, reduced motion, responsive 280–1440px, mobile keyboard simulation, tap-highlight handling, home ↔ tutorial transition continuity.
 - Visual regression checks at 390×844 before/after non-visual refactors: identical within 1/255 gradient dithering noise.
 - Remaining work: Git commit/push; non-blocking follow-ups are a real screen-reader/device audit and the two ESLint `no-img-element` warnings.

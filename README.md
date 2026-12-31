@@ -87,6 +87,18 @@ docs/
 - **Responsive readiness**: mobile-first with breakpoint scaffold (`601px` tablet, `1024px` desktop). Desktop layout is not designed because Figma only provides mobile screens.
 - **Assessment materials**: runtime assets and fonts are stored in `public/`; the original assessment source folder (PDF, font archive, Lottie) has been removed from the workspace after copying what the app needs.
 
+## Deployment (Cloudflare Pages)
+
+The app is configured as a static export (`output: "export"` in `next.config.ts`), so it can be deployed to **Cloudflare Pages**:
+
+- **Framework preset**: Next.js (Static HTML Export) or None
+- **Build command**: `npm run build`
+- **Build output directory**: `out`
+- **Node.js**: 20 or later
+- **Project name**: `mfj-app` → `https://mfj-app.pages.dev`
+
+OpenNext/Workers configuration is not required for Pages and has been removed from the repository. `public/_headers` is included for static asset caching.
+
 ## Git workflow
 
 All current work lives on `main` (the repository is still local; commit and remote setup are pending). For future changes or contributions:
